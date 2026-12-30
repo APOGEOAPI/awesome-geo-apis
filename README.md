@@ -14,7 +14,7 @@ Categorized by primary capability. Each entry includes pricing tier, free quota,
 
 | API | Free tier | Auth | Cities? | Notes |
 |-----|-----------|------|---------|-------|
-| **[ApogeoAPI](https://apogeoapi.com)** | 1,000 req/mo + 14-day full trial | API key | ✅ 150K+ | Countries + states + cities + currencies + IP geo + FX rates in one API |
+| **[ApogeoAPI](https://apogeoapi.com)** | No (30-day free trial) | API key | ✅ 150K+ | Countries + states + cities + currencies + IP geo + FX rates in one API |
 | [RestCountries](https://restcountries.com) | Unlimited | None | ❌ | Open source community fork. Country data only. |
 | [GeoDB Cities](https://rapidapi.com/wirefreethought/api/geodb-cities) | 1,000 req/day | RapidAPI | ✅ | Cities-only specialist. RapidAPI marketplace. |
 | [CountryLayer](https://countrylayer.com) | 100 req/mo | API key | ❌ | Fixer's country API. Limited free tier. |
@@ -23,7 +23,7 @@ Categorized by primary capability. Each entry includes pricing tier, free quota,
 
 | API | Free tier | Auth | Accuracy | Notes |
 |-----|-----------|------|----------|-------|
-| **[ApogeoAPI](https://apogeoapi.com/ip-geolocation-api)** | 1,000 req/mo (paid plans) | API key | City | Country, city, timezone, ISP. Bundled with country/city/FX data. |
+| **[ApogeoAPI](https://apogeoapi.com/ip-geolocation-api)** | No (30-day free trial) | API key | City | Country, city, timezone, ISP. Bundled with country/city/FX data. |
 | [ipapi.co](https://ipapi.co) | 1,000 req/day | Optional | City | No-auth free tier. |
 | [ipinfo.io](https://ipinfo.io) | 50,000 req/mo | API key | City | Generous free tier. ASN included. |
 | [ipstack](https://ipstack.com) | 100 req/mo (HTTPS paid) | API key | City | HTTPS gated behind paid plan. |
@@ -34,7 +34,7 @@ Categorized by primary capability. Each entry includes pricing tier, free quota,
 
 | API | Free tier | Auth | Currencies | Notes |
 |-----|-----------|------|------------|-------|
-| **[ApogeoAPI](https://apogeoapi.com/exchange-rates-api)** | 1,000 req/mo (paid plans) | API key | 161 | Live FX bundled inline with country responses. 25 base currencies. |
+| **[ApogeoAPI](https://apogeoapi.com/exchange-rates-api)** | No (30-day free trial) | API key | 161 | Live FX bundled inline with country responses. 25 base currencies. |
 | [ExchangeRate-API](https://www.exchangerate-api.com) | 1,500 req/mo | API key | 161 | FX-only specialist. Free tier limited. |
 | [Frankfurter](https://www.frankfurter.app) | Unlimited | None | 33 (ECB) | Open source ECB-sourced rates. No LatAm. |
 | [Open Exchange Rates](https://openexchangerates.org) | 1,000 req/mo | API key | 200+ | Hourly updates on free tier. |
@@ -44,7 +44,7 @@ Categorized by primary capability. Each entry includes pricing tier, free quota,
 
 | API | Free tier | Auth | DST? | Notes |
 |-----|-----------|------|------|-------|
-| **[ApogeoAPI](https://apogeoapi.com/countries-api)** | 1,000 req/mo | API key | ✅ | Timezone bundled inline with each country. |
+| **[ApogeoAPI](https://apogeoapi.com/countries-api)** | No (30-day free trial) | API key | ✅ | Timezone bundled inline with each country. |
 | [TimezoneDB](https://timezonedb.com) | 1 req/sec | API key | ✅ | Lookup by lat/lng or zone name. |
 | [WorldTimeAPI](http://worldtimeapi.org) | Unlimited | None | ✅ | Open source, simple endpoint per timezone. |
 
@@ -69,7 +69,7 @@ Categorized by primary capability. Each entry includes pricing tier, free quota,
 
 | API | Free tier | Notes |
 |-----|-----------|-------|
-| **[ApogeoAPI](https://apogeoapi.com)** | 1,000 req/mo + 14-day full trial | Countries + states + cities + IP geo + 161 exchange rates in one product. |
+| **[ApogeoAPI](https://apogeoapi.com)** | No (30-day free trial) | Countries + states + cities + IP geo + 161 exchange rates in one product. |
 | [Apilayer](https://apilayer.com) | Per API | Family of single-purpose APIs (Fixer, Numverify, Mailboxlayer, etc.). |
 
 ---
